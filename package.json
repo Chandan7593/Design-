@@ -1,0 +1,34 @@
+{
+  "name": "getlate-social-integration",
+  "version": "1.0.0",
+  "description": "Social media integration using Late API (getlate.dev) - Post to 13+ platforms with one API",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "example:post": "node examples/create-post.js",
+    "example:schedule": "node examples/schedule-post.js",
+    "example:webhook": "node examples/webhook-server.js"
+  },
+  "keywords": [
+    "social-media",
+    "api",
+    "twitter",
+    "instagram",
+    "linkedin",
+    "tiktok",
+    "facebook",
+    "youtube",
+    "late",
+    "getlate",
+    "social-integration"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
